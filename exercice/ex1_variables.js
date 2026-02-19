@@ -6,6 +6,6 @@ function infosEtudiant(nom, note) {
     }
 }
 
-// Test
+
 console.log(infosEtudiant("Hiba", 14)); // Hiba : 14/20 → Admis
 console.log(infosEtudiant("Youssef", 8)); // Youssef : 8/20 → Ajourné

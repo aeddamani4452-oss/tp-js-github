@@ -12,5 +12,5 @@ function fizzBuzz(n) {
     }
 }
 
-// Test
+
 fizzBuzz(20);
